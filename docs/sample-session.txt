@@ -1,0 +1,40 @@
+=== What you type in ConsoleClient (and what the client prints) ===
+connected to localhost:6123   (type QUIT to leave)
+> OK  PONG
+> ERR Please LOGIN first
+> ERR Invalid username or password
+> OK  Welcome Warden
+    ADMIN | Warden | 
+> OK  Room added
+> OK  Student added. Login: 1BG24CS044 / welcome123
+> OK  Room A101 allotted to 1BG24CS044
+> OK  
+    Student | 1BG24CS044 - Dhanik GK K
+    Room | A101
+    Monthly fee | Rs. 4500
+    Months billed | 1
+    Total billed | Rs. 4500
+    Total paid | Rs. 0
+    Balance due | Rs. 4500
+> OK  
+    1BG24CS044 | Dhanik GK K | 9876543210 | CSE | 2 | Kumar | 9123456780 | A101
+> ERR Unknown command FLY_TO_MOON
+> OK  Goodbye
+
+=== What the SERVER prints at the same time ===
+[08:47:02] data folder: data
+[08:47:02] HOSTEL SERVER waiting for the CLIENTS on TCP port 6123 ...
+[08:47:03] client C1 connected from /127.0.0.1:54728
+[08:47:03] C1 <- PING
+[08:47:03] C1 <- DASHBOARD
+[08:47:03] C1 <- LOGIN admin ****
+[08:47:03] C1 <- LOGIN admin ****
+[08:47:03] C1 (admin) <- ROOM_ADD|A101|2|Double|4500|1
+[08:47:03] C1 (admin) <- STUDENT_ADD|1BG24CS044|Dhanik GK K|9876543210|CSE|2|Kumar|9123456780
+[08:47:03] C1 (admin) <- ALLOT|1BG24CS044|A101
+[08:47:03] C1 (admin) <- FEE_STATUS|1BG24CS044
+[08:47:03] C1 (admin) <- STUDENT_LIST
+[08:47:03] C1 (admin) <- FLY_TO_MOON
+[08:47:03] C1 (admin) <- QUIT
+[08:47:03] C1 disconnected
+[08:47:04] server stopped, 11 requests handled

@@ -1,0 +1,18 @@
+
+# Java compiled files
+out/
+*.class
+
+# Runtime database
+data/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
